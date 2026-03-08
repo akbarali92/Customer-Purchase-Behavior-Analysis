@@ -1,0 +1,101 @@
+order_id,order_date,customer_id,customer_city,product_category,quantity,price,discount,payment_method
+2001,2025-03-23,508,Karachi,Clothing,1,22,0.1,Credit Card
+2002,2025-03-28,514,Lahore,Electronics,5,54,0.2,Credit Card
+2003,2025-01-28,501,Faisalabad,Clothing,2,268,0.2,Mobile Wallet
+2004,2025-01-29,526,Lahore,Clothing,4,311,0.1,Mobile Wallet
+2005,2025-02-13,525,Islamabad,Electronics,3,89,0.05,Credit Card
+2006,2025-02-18,520,Islamabad,Electronics,1,193,0.1,Mobile Wallet
+2007,2025-03-10,503,Faisalabad,Home Decor,1,482,0.15,Cash on Delivery
+2008,2025-03-15,502,Karachi,Home Decor,2,370,0.0,Credit Card
+2009,2025-01-30,515,Islamabad,Clothing,1,204,0.1,Cash on Delivery
+2010,2025-02-15,523,Lahore,Groceries,2,353,0.1,Debit Card
+2011,2025-03-10,513,Islamabad,Groceries,2,93,0.15,Debit Card
+2012,2025-03-29,508,Lahore,Home Decor,3,441,0.0,Mobile Wallet
+2013,2025-02-04,529,Islamabad,Clothing,1,118,0.2,Mobile Wallet
+2014,2025-02-20,505,Karachi,Groceries,4,83,0.1,Cash on Delivery
+2015,2025-03-16,513,Islamabad,Clothing,4,469,0.2,Debit Card
+2016,2025-03-07,528,Lahore,Clothing,4,56,0.0,Debit Card
+2017,2025-03-29,513,Rawalpindi,Groceries,4,315,0.0,Mobile Wallet
+2018,2025-03-09,522,Lahore,Groceries,3,293,0.0,Cash on Delivery
+2019,2025-03-24,514,Karachi,Toys,3,67,0.1,Credit Card
+2020,2025-02-03,517,Lahore,Home Decor,5,400,0.05,Debit Card
+2021,2025-01-20,518,Faisalabad,Electronics,3,400,0.05,Cash on Delivery
+2022,2025-03-04,529,Islamabad,Clothing,1,67,0.1,Credit Card
+2023,2025-01-31,503,Rawalpindi,Electronics,5,494,0.0,Debit Card
+2024,2025-01-17,506,Islamabad,Groceries,4,494,0.2,Mobile Wallet
+2025,2025-01-28,523,Islamabad,Toys,5,396,0.05,Cash on Delivery
+2026,2025-02-26,508,Karachi,Electronics,5,241,0.0,Cash on Delivery
+2027,2025-01-03,519,Karachi,Electronics,5,293,0.05,Credit Card
+2028,2025-04-01,529,Lahore,Home Decor,1,127,0.0,Credit Card
+2029,2025-03-07,507,Faisalabad,Clothing,2,152,0.15,Mobile Wallet
+2030,2025-02-01,507,Lahore,Electronics,4,423,0.15,Mobile Wallet
+2031,2025-02-15,528,Lahore,Electronics,4,220,0.15,Credit Card
+2032,2025-02-21,508,Karachi,Clothing,3,419,0.0,Mobile Wallet
+2033,2025-01-18,515,Karachi,Electronics,4,103,0.1,Mobile Wallet
+2034,2025-03-12,527,Lahore,Electronics,1,35,0.2,Debit Card
+2035,2025-01-22,507,Rawalpindi,Electronics,4,258,0.15,Debit Card
+2036,2025-02-18,530,Rawalpindi,Home Decor,1,209,0.1,Mobile Wallet
+2037,2025-03-31,505,Karachi,Home Decor,5,348,0.15,Debit Card
+2038,2025-01-08,502,Islamabad,Electronics,5,386,0.2,Credit Card
+2039,2025-03-16,506,Lahore,Groceries,4,267,0.2,Credit Card
+2040,2025-01-24,522,Karachi,Toys,1,314,0.0,Credit Card
+2041,2025-03-14,502,Faisalabad,Electronics,2,306,0.2,Mobile Wallet
+2042,2025-03-26,511,Islamabad,Clothing,5,299,0.2,Cash on Delivery
+2043,2025-01-31,522,Islamabad,Toys,3,212,0.05,Cash on Delivery
+2044,2025-01-10,519,Lahore,Electronics,1,244,0.2,Debit Card
+2045,2025-03-06,529,Lahore,Clothing,3,77,0.1,Cash on Delivery
+2046,2025-02-06,523,Islamabad,Groceries,2,234,0.2,Credit Card
+2047,2025-03-27,529,Karachi,Home Decor,5,163,0.0,Credit Card
+2048,2025-01-14,510,Faisalabad,Clothing,5,89,0.1,Cash on Delivery
+2049,2025-01-27,509,Lahore,Electronics,3,268,0.15,Mobile Wallet
+2050,2025-02-05,525,Karachi,Home Decor,1,11,0.1,Debit Card
+2051,2025-02-26,518,Lahore,Electronics,5,371,0.15,Credit Card
+2052,2025-03-30,527,Islamabad,Groceries,2,289,0.0,Debit Card
+2053,2025-02-25,512,Lahore,Home Decor,2,31,0.1,Debit Card
+2054,2025-03-29,512,Faisalabad,Toys,2,351,0.0,Debit Card
+2055,2025-01-31,529,Rawalpindi,Electronics,2,419,0.05,Debit Card
+2056,2025-02-12,509,Karachi,Electronics,4,420,0.05,Mobile Wallet
+2057,2025-01-05,527,Rawalpindi,Home Decor,4,123,0.05,Cash on Delivery
+2058,2025-01-30,513,Islamabad,Home Decor,2,22,0.05,Credit Card
+2059,2025-02-05,513,Faisalabad,Home Decor,3,338,0.2,Credit Card
+2060,2025-01-15,509,Lahore,Electronics,3,101,0.2,Mobile Wallet
+2061,2025-02-14,517,Lahore,Toys,3,233,0.2,Debit Card
+2062,2025-02-02,501,Faisalabad,Groceries,1,372,0.15,Debit Card
+2063,2025-02-16,520,Islamabad,Electronics,4,45,0.1,Cash on Delivery
+2064,2025-03-06,511,Rawalpindi,Home Decor,3,351,0.15,Debit Card
+2065,2025-01-25,522,Karachi,Groceries,4,350,0.15,Cash on Delivery
+2066,2025-02-21,510,Islamabad,Clothing,5,436,0.0,Mobile Wallet
+2067,2025-03-16,515,Rawalpindi,Toys,5,345,0.1,Debit Card
+2068,2025-03-07,522,Lahore,Home Decor,4,416,0.05,Cash on Delivery
+2069,2025-01-12,508,Karachi,Clothing,2,354,0.1,Credit Card
+2070,2025-01-06,528,Lahore,Toys,2,253,0.2,Mobile Wallet
+2071,2025-03-22,516,Rawalpindi,Clothing,5,109,0.15,Debit Card
+2072,2025-03-25,525,Rawalpindi,Clothing,1,467,0.0,Debit Card
+2073,2025-03-31,518,Karachi,Electronics,5,247,0.0,Mobile Wallet
+2074,2025-01-18,518,Faisalabad,Home Decor,4,351,0.2,Mobile Wallet
+2075,2025-03-20,515,Karachi,Toys,5,228,0.2,Mobile Wallet
+2076,2025-02-03,525,Faisalabad,Toys,2,440,0.1,Debit Card
+2077,2025-02-05,508,Islamabad,Home Decor,4,49,0.1,Cash on Delivery
+2078,2025-03-11,508,Rawalpindi,Clothing,1,80,0.05,Debit Card
+2079,2025-01-09,518,Rawalpindi,Toys,4,218,0.1,Credit Card
+2080,2025-01-27,523,Lahore,Groceries,4,209,0.2,Mobile Wallet
+2081,2025-03-03,510,Rawalpindi,Toys,1,492,0.1,Debit Card
+2082,2025-03-04,516,Lahore,Toys,2,149,0.15,Cash on Delivery
+2083,2025-03-27,527,Rawalpindi,Clothing,4,380,0.05,Credit Card
+2084,2025-02-20,503,Rawalpindi,Clothing,5,298,0.0,Mobile Wallet
+2085,2025-01-24,511,Karachi,Toys,1,143,0.15,Cash on Delivery
+2086,2025-02-13,509,Lahore,Toys,4,152,0.15,Credit Card
+2087,2025-03-11,508,Lahore,Electronics,1,497,0.1,Credit Card
+2088,2025-02-01,520,Karachi,Clothing,2,439,0.0,Debit Card
+2089,2025-03-02,515,Islamabad,Home Decor,1,298,0.05,Debit Card
+2090,2025-03-19,525,Karachi,Home Decor,5,392,0.0,Credit Card
+2091,2025-03-16,519,Rawalpindi,Toys,1,485,0.1,Debit Card
+2092,2025-01-10,504,Islamabad,Groceries,5,363,0.05,Credit Card
+2093,2025-03-14,514,Islamabad,Electronics,1,187,0.2,Cash on Delivery
+2094,2025-01-02,504,Rawalpindi,Home Decor,4,431,0.15,Mobile Wallet
+2095,2025-04-01,524,Faisalabad,Home Decor,2,232,0.05,Mobile Wallet
+2096,2025-03-01,509,Islamabad,Clothing,4,432,0.2,Credit Card
+2097,2025-02-05,519,Faisalabad,Toys,4,134,0.15,Cash on Delivery
+2098,2025-01-04,506,Rawalpindi,Clothing,4,445,0.1,Cash on Delivery
+2099,2025-02-03,523,Islamabad,Groceries,3,153,0.2,Credit Card
+2100,2025-03-08,524,Rawalpindi,Toys,2,53,0.05,Debit Card
